@@ -1,1 +1,11 @@
-Placeholder
+### ADIRS
+* `L:A320_Neo_ADIRS_STATE`
+  * Enum
+* `L:A320_Neo_ADIRS_IN_ALIGN`
+  * Bool
+* `L:A320_Neo_ADIRS_KNOB_1`
+  * Enum
+* `L:A320_Neo_ADIRS_KNOB_2`
+  * Enum
+* `L:A320_Neo_ADIRS_KNOB_3`
+  * Enum
