@@ -2,13 +2,13 @@ Used to set the autothrust selected speed.<br />
 
 Mach:<br /> 
 `
-Coherent.call("AP_MACH_VAR_SET", 1, mach);
+Coherent.call("AP_MACH_VAR_SET", 1, mach);<br /> 
 SimVar.SetSimVarValue("K:AP_MANAGED_SPEED_IN_MACH_ON", "number", 1);
 `
 
 Knots:<br /> 
 `
-Coherent.call("AP_SPD_VAR_SET", 1, speed);
+Coherent.call("AP_SPD_VAR_SET", 1, speed);<br /> 
 SimVar.SetSimVarValue("K:AP_MANAGED_SPEED_IN_MACH_OFF", "number", 1);
 `
 
