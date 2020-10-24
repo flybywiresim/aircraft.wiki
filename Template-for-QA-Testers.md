@@ -4,6 +4,7 @@
 
 **Version of the sim**: 
 **PR Tested**: #
+
 **Object of test**:
 
 
@@ -24,9 +25,13 @@
 **Flight Notes**
 
 **Start up**:
+
 **Taxi/Takeoff**:
+
 **Cruise**:
+
 **Descent/Landing**:
+
 **Shutdown**:
 
 
