@@ -4,6 +4,8 @@
 
 **Version of the sim**: 
 **PR Tested**: #
+**Object of test**:
+
 
 **Testing technique**: 
 
@@ -18,6 +20,19 @@
 4.
 
 5.
+
+**Flight Notes**
+
+**Start up**:
+**Taxi/Takeoff**:
+**Cruise**:
+**Descent/Landing**:
+**Shutdown**:
+
+
+
+
+**issues (if any):
 
 **Overall Rating**: Good/To be improved
 
