@@ -22,6 +22,7 @@
 
 5.
 
+
 **Flight Notes**
 
 **Start up**:
@@ -37,7 +38,7 @@
 
 
 
-**issues (if any):
+**issues (if any)**:
 
 **Overall Rating**: Good/To be improved
 
