@@ -1,4 +1,4 @@
-This is a list of procedures that experience strange issues (not known issues e.g. non-implemented legs or transitions!), or have a good sequence of legs to prove certain aspects of the LNAV code.
+This is a list of procedures that experience strange issues (not known issues e.g. non-implemented legs or transitions!), or have a good sequence of legs to prove certain aspects of the LNAV code (including stuff not implemented yet).
 
 Proc | Notes
 -----| -----
