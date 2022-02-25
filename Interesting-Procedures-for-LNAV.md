@@ -10,3 +10,4 @@ EGKK 26L LAM6M | Forced turn
 LOWI 08 KOGO3J, OBED3J, RTT3J, or UNKE2J | Forced turn into HA
 LSZH ILS16 via KLO | Nice HF example
 NZHN ILS18L via YOGIT | Nice HF example
+LOWL ILS 26 via LNZ | Nice HF-CF example
