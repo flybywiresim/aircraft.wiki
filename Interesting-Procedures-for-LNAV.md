@@ -11,4 +11,5 @@ LOWI 08 KOGO3J, OBED3J, RTT3J, or UNKE2J | Forced turn into HA
 LSZH ILS16 via KLO | Nice HF example
 NZHN ILS18L via YOGIT | Nice HF example
 LOWL ILS 26 via LNZ | Nice HF-CF example
+SKRG ILS ILS01-Z via RNG | Nice HF-CF example
 GARM24 - EDNY ILS24 | Good example of approach the needs legs deleted to string it with the STAR
