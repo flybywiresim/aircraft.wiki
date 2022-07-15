@@ -15,3 +15,4 @@ SKRG ILS ILS01-Z via RNG | Nice HF-CF example
 GARM24 - EDNY ILS24 | Good example of approach the needs legs deleted to string it with the STAR
 RJAA SUNNS2 SID 16R | MS/Navblue data starts with an FD leg that isn't handled well
 SBFZ EDVA1A SID 13 | CI -> IF -> TF sequence which geom stringing doesn't handle properly
+EDDF TAU2Q SID 23L | CI -> FA sequence isn't handled well
