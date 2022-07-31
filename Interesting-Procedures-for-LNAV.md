@@ -16,4 +16,4 @@ GARM24 - EDNY ILS24 | Good example of approach the needs legs deleted to string 
 RJAA SUNNS2 SID 16R | MS/Navblue data starts with an FD leg that isn't handled well
 SBFZ EDVA1A SID 13 | CI -> IF -> TF sequence which geom stringing doesn't handle properly
 EDDF TAU2Q SID 23L | CI -> FA sequence isn't handled well
-LZIB TOVKA1A SID 31 | 329 degree forced transition from CA -> CI
+LZIB TOVKA1A SID 31 | 329 degree forced transition from CA -> CI. CI leg sequences before the course capture transition has a chance
